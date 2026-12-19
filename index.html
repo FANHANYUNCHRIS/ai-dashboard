@@ -87,8 +87,8 @@ function render(data) {
       <div class="top"><span class="name">${esc(NAMES[a.name] || a.name)}</span>
         ${a.busy ? '<span class="tag">工作中</span>' : '<span class="idle">待命</span>'}
         <span class="big" style="color:${color(a.cap)}">${a.cap == null ? '—' : Math.round(a.cap) + '%'}</span></div>
-      ${a.limits.filter(l => l.left != null || l.reset).map(l => { const p = now(l); return `<div class="row">
-        <div class="lab"><span>${esc(l.span)}剩 ${p == null ? '?' : Math.round(p) + '%'}</span><span>${esc(until(l.reset))}</span></div>
+      ${a.limits.map(l => { const p = now(l); return `<div class="row">
+        <div class="lab"><span>${esc(l.span)}${p == null ? '：還沒有數字' : '剩 ' + Math.round(p) + '%'}</span><span>${esc(until(l.reset))}</span></div>
         <div class="bar"><i style="width:${p ?? 0}%;background:${color(p)}"></i></div></div>`; }).join('')}
       ${a.limits.some(l => l.note) ? `<div class="note">${esc(a.limits.map(l => l.note).filter(Boolean)[0])}</div>` : ''}
     </section>`).join('');
