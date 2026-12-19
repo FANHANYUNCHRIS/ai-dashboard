@@ -68,7 +68,9 @@ const now = (l) => { // 已過重置時間就當補滿
   return l.left;
 };
 function render(data) {
-  const ais = data.ais.map(a => {
+  const ORDER = ['Claude', 'GPT（Codex）'];  // 擁有者 12-20：Claude 第一、GPT 第二，其他照原順序
+  const rank = a => { const i = ORDER.indexOf(a.name); return i < 0 ? 99 : i; };
+  const ais = [...data.ais].sort((a, b) => rank(a) - rank(b)).map(a => {
     const known = a.limits.map(now).filter(x => x != null);
     return {...a, cap: known.length ? Math.min(...known) : null};
   });
