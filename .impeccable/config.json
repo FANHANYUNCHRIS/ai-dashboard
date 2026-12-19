@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-19T17:41:14.722Z",
+        "reason": "owner asked that the working AI card lights up (他會亮起來); glow marks busy state"
+      }
+    ]
+  }
+}
