@@ -17,8 +17,8 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,"PingFang TC","Noto Sans TC",sans-serif;
   padding:calc(env(safe-area-inset-top) + 18px) 16px calc(env(safe-area-inset-bottom) + 24px)}
 main{max-width:640px;margin:0 auto}
-h1{font-size:30px;line-height:1.1;margin:0 0 4px;font-weight:800}
-.sub{color:var(--dim);font-size:14px;margin:0 0 18px}
+h1{font-size:15px;line-height:1.2;margin:0 0 2px;font-weight:700;color:var(--ink)}
+.sub{color:var(--dim);font-size:13px;margin:0 0 6px}
 .next{background:linear-gradient(135deg,#1d3b32,#16202b);border:1px solid #2c5a4b;border-radius:18px;padding:14px 16px;margin-bottom:16px}
 .next b{color:var(--ok);font-size:20px}
 .next small{display:block;color:var(--dim);font-size:13px}
@@ -42,11 +42,11 @@ footer{color:var(--dim);font-size:12px;text-align:center;margin-top:18px}
 </head>
 <body>
 <main>
-<h1>AI 額度看板</h1>
-<p class="sub" id="sub">讀取中…</p>
 <div id="next"></div>
 <div id="list"></div>
-<footer>亮綠框＝正在工作。每 2 分鐘從電腦更新一次；電腦關機就會停在最後一次的數字。</footer>
+<footer><h1>AI 額度看板</h1>
+<p class="sub" id="sub">讀取中…</p>
+亮綠框＝正在工作。每 2 分鐘從電腦更新一次；電腦關機就會停在最後一次的數字。</footer>
 </main>
 <script>
 {
